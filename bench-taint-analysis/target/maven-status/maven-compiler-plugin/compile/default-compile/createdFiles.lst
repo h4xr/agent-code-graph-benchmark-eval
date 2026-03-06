@@ -1,0 +1,5 @@
+com/benchmark/taint/UserRepository.class
+com/benchmark/taint/UserValidator.class
+com/benchmark/taint/UserService.class
+com/benchmark/taint/UserController.class
+com/benchmark/taint/SqlExecutor.class
